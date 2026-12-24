@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
@@ -95,11 +96,13 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0151-reverse-words-in-a-string](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0402-remove-k-digits](https://github.com/abhishek91soni/Leetcode-solutions/tree/master/0402-remove-k-digits) |
